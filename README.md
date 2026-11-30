@@ -1,2 +1,0 @@
-# canorastore.github.io
-halo
